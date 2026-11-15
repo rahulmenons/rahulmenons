@@ -14,6 +14,7 @@
 
 ###  About Me
 
+-  M.Sc. Applied Artificial Intelligence @ **University of Wollongong Dubai** 
 -  B.Tech Computer Science @ **Rajagiri School of Engineering & Technology** · Minor: Robotics & Automation
 -  Built a **RAG-based enterprise AI system** for automated RFP proposal generation — accepted & presented at **IC3SIS'26**
 -  Interned at **EC-Council** (Web App Developer) and **Rixos Premium Dubai** (IT & Cybersecurity Operations)
