@@ -30,17 +30,6 @@
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![C/C++](https://img.shields.io/badge/C%2FC++-00599C?style=flat-square&logo=c&logoColor=white)
 ![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
-
-**Frontend & 3D**
-
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
-![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=three.js&logoColor=white)
-![WebGL](https://img.shields.io/badge/WebGL-990000?style=flat-square&logo=webgl&logoColor=white)
-![GSAP](https://img.shields.io/badge/GSAP-88CE02?style=flat-square&logo=greensock&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-
 **Backend & Databases**
 
 ![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
@@ -70,15 +59,5 @@
 ![Blender](https://img.shields.io/badge/Blender-E87D0D?style=flat-square&logo=blender&logoColor=white)
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
-
----
-
-###  Featured Projects
-
-| Project | Description | Tech |
-|---|---|---|
-| [ RAG Proposal Engine] | Enterprise AI system that automates RFP evaluation, scoring & proposal generation · **IC3SIS'26** | Python · LLaMA 3.2 · RAG · Django · PostgreSQL · Gemini |
-| [ 3D Portfolio] | Fully interactive 3D world with custom Blender models — explore my work like a game | Three.js · WebGL · GSAP · Blender |
-| [ Live Bus Tracker] | Real-time bus tracking app with ETA alerts & incident reporting for drivers and passengers | Flutter · Firebase · OpenWeatherMap |
 
 ---
